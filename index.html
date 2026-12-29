@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ignint Industries builds fast, privacy-first software and tools for makers, including SpoolTrack - Filament Tracker.">
+<title>Ignint Industries</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0e14;--card:#141923;--dim:#1b2230;--text:#eef2f7;--muted:rgba(238,242,247,.66);--line:rgba(238,242,247,.10);--blue:#0A84FF;--teal:#2dd4bf}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:400 16px/24px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding:64px 20px 56px;display:flex;flex-direction:column;gap:28px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;width:fit-content;padding:4px 12px;border-radius:999px;background:rgba(10,132,255,.14);color:#66b2ff;font-size:13px;font-weight:500}
+h1{font-size:34px;line-height:40px;font-weight:600;margin:14px 0 10px;letter-spacing:-.02em}
+h2{font-size:20px;line-height:26px;font-weight:500;margin:0 0 12px}
+p{margin:0;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:500;background:var(--dim);color:var(--text)}
+.badge--teal{background:rgba(45,212,191,.13);color:#5eead4}
+.badge--blue{background:rgba(10,132,255,.14);color:#66b2ff}
+.app-title{font-size:22px;line-height:28px;font-weight:600;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 16px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;background:var(--dim);color:var(--text);border:1px solid var(--line)}
+.btn--primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.pill-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.pill-card b{display:block;font-size:15px;margin-bottom:2px}
+.pill-card span{font-size:13.5px;color:var(--muted)}
+a.inline{color:var(--text);text-decoration:underline dotted rgba(238,242,247,.5);text-underline-offset:4px}
+footer{padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Independent Software Studio</div>
+    <h1>Ignint Industries</h1>
+    <p>Practical, privacy-first mobile apps and tools built for makers and 3D printing enthusiasts. Simple, fast, and designed to work completely offline.</p>
+  </header>
+
+  <section class="grid">
+    <div class="pill-card"><b>100% Offline</b><span>No mandatory accounts or cloud lock-in</span></div>
+    <div class="pill-card"><b>Zero Tracking</b><span>No ads, no analytics, no data resale</span></div>
+    <div class="pill-card"><b>Maker Built</b><span>Focused utility apps for real workshops</span></div>
+  </section>
+
+  <section>
+    <h2>Featured App</h2>
+    <div class="card">
+      <div class="badges">
+        <span class="badge badge--blue">iOS &amp; iPadOS</span>
+        <span class="badge badge--teal">Android</span>
+        <span class="badge">v1.0</span>
+      </div>
+      <div class="app-title">SpoolTrack - Filament Tracker</div>
+      <p>Track how much filament remains on every spool in your workshop, log print usage in seconds with quick-subtract and Undo, flag abrasive CF/GF spools with hardened nozzle reminders, and filter by material or low stock &mdash; completely offline with unlimited spools.</p>
+      <div class="links">
+        <a class="btn btn--primary" href="https://ignint.github.io/spooltrack-privacy/roadmap/" target="_blank" rel="noopener noreferrer">Public Roadmap</a>
+        <a class="btn" href="https://ignint.github.io/spooltrack-privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a class="btn" href="mailto:tyler@ignint.net">Support</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact &amp; Support</h2>
+    <p>Questions, app support, or business inquiries: <a class="inline" href="mailto:tyler@ignint.net">tyler@ignint.net</a></p>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Ignint Industries</span>
+    <span><a class="inline" href="https://ignint.net">ignint.net</a> &middot; <a class="inline" href="mailto:tyler@ignint.net">tyler@ignint.net</a></span>
+  </footer>
+</main>
+</body>
+</html>
