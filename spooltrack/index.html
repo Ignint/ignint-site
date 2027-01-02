@@ -48,7 +48,7 @@ main.lumi-root {
   width: 100%;
   max-width: 680px;
   margin-inline: auto;
-  padding: 64px var(--page-px) 56px;
+  padding: 40px var(--page-px) 56px;
   display: flex;
   flex-direction: column;
   align-items: stretch;
@@ -59,7 +59,7 @@ main.lumi-root {
 @media (min-width: 560px) {
   main.lumi-root {
     --page-px: 24px;
-    padding: 72px var(--page-px) 64px;
+    padding: 48px var(--page-px) 64px;
   }
 }
 main.lumi-root > section { width: 100%; }
@@ -417,9 +417,26 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   padding-top: 6px;
   border-top: 1px solid var(--on-surface-low);
 }
+.site-nav{position:sticky;top:0;z-index:10;background:rgba(11,14,20,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(238,242,247,.10)}
+.site-nav-inner{max-width:680px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.nav-brand{color:#eef2f7;font-size:14.5px;font-weight:600;text-decoration:none;letter-spacing:-.01em}
+.nav-links{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px}
+.nav-links a{color:rgba(238,242,247,.66);text-decoration:none;font-weight:500}
+.nav-links a:hover,.nav-links a.active{color:#eef2f7}
 </style>
 </head>
 <body>
+<nav class="site-nav" aria-label="Primary">
+  <div class="site-nav-inner">
+    <a class="nav-brand" href="https://ignint.net/">Ignint Industries</a>
+       <div class="nav-links">
+      <a href="https://ignint.net/">Home</a>
+      <a href="https://ignint.net/spooltrack/" class="active">SpoolTrack</a>
+      <a href="https://ignint.github.io/spooltrack-privacy/">Privacy</a>
+      <a href="mailto:tyler@ignint.net">Support</a>
+    </div>
+  </div>
+</nav>
 <main class="lumi-root">
 
   <section>
