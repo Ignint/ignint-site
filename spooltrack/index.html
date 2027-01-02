@@ -99,6 +99,11 @@ p, ul, ol { margin: 0 0 10px; }
 p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
 strong, b { font-weight: 540; font-variation-settings: "wght" 540; }
 .tnum { font-variant-numeric: tabular-nums; }
+code {
+  font-family: var(--ff-mono);
+  font-size: 13.5px;
+  color: var(--teal);
+}
 
 /* Neutral dotted link underlines */
 a {
@@ -419,13 +424,14 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   <section>
     <div class="tag-row">
-      <span class="tag tag--amber"><span class="tag-dot"></span>iOS v1.0 &middot; In App Store Review</span>
-      <span class="tag tag--teal"><span class="tag-dot"></span>Android v1.0 &middot; Preparing for Google Play</span>
+      <span class="tag tag--blue"><span class="tag-dot"></span>Both Submitted / In Review</span>
+      <span class="tag tag--amber"><span class="tag-dot"></span>iOS v1.0 (1) &middot; Waiting for Review</span>
+      <span class="tag tag--teal"><span class="tag-dot"></span>Android v1.0 (1) &middot; In Review</span>
     </div>
     <h1>SpoolTrack - Filament Tracker</h1>
     <p class="intro">100% offline, no account, no subscription, no ads, unlimited spools, zero tracking. Here is what ships in v1.0 and what is coming next for makers.</p>
     <div class="header-meta">
-      <span class="tnum">Updated Dec 27, 2026</span>
+      <span class="tnum">Last updated January 1, 2027</span>
       <a href="https://ignint.github.io/spooltrack-privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
     </div>
 
@@ -454,13 +460,13 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <div class="dual">
       <div>
         <span class="tag tag--amber">iOS &amp; iPadOS</span>
-        <h3>iOS v1.0</h3>
-        <p><strong>Submitted &mdash; In App Store Review.</strong> Waiting for Apple approval before going live on the App Store.</p>
+        <h3>iOS v1.0 (1)</h3>
+        <p><strong>Waiting for Review.</strong> Resubmitted Dec 28, 2026. Waiting for Apple approval before going live on the App Store.</p>
       </div>
       <div>
         <span class="tag tag--teal">Android</span>
-        <h3>Android v1.0</h3>
-        <p><strong>Built &amp; Tested &mdash; Preparing for Google Play Launch.</strong> Aligned with iOS so both platforms launch as v1.0.</p>
+        <h3>Android v1.0 (1)</h3>
+        <p><strong>Submitted to Production &mdash; In Review.</strong> Submitted Dec 30, 2026 under Ignint Industries (<code>com.ignint.spooltrack</code>).</p>
       </div>
     </div>
   </section>
@@ -537,7 +543,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
         <div class="track-node track-node--blue">
           <div class="track-bar"></div>
           <span class="track-ver">v1.0.1</span>
-          <span class="track-label">Filter Polish</span>
+          <span class="track-label">Polish &amp; Parity</span>
         </div>
         <div class="track-node track-node--amber">
           <div class="track-bar"></div>
@@ -560,12 +566,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <div class="item-stack">
       <div class="item">
         <div class="item-head">
-          <h3>v1.0.1 &mdash; Polish &amp; Quick Fixes</h3>
+          <h3>v1.0.1 &mdash; Polish &amp; Parity</h3>
           <span class="tag tag--blue">Next Patch</span>
         </div>
         <ul class="bullet-list">
+          <li><strong>Custom material names (&ldquo;Resin/Other&rdquo;):</strong> add specialty labels like Support for PLA, HIPS, or PP that display on cards and feed dynamic filter chips.</li>
+          <li><strong>Home card swipe actions:</strong> swipe left to delete with confirmation/Undo, swipe right to edit.</li>
+          <li><strong>Unified weight sliders on iOS:</strong> match Android with 250g/500g/1000g presets and Starting/Remaining sliders.</li>
+          <li><strong>Simplified basic color presets:</strong> clean everyday color names across both iOS and Android alongside the custom picker.</li>
           <li><strong>Conditional &ldquo;Clear filters&rdquo; link:</strong> appears only when filters are active, keeping the &ldquo;All&rdquo; chip scoped to material type.</li>
-          <li><strong>Small usability polish:</strong> minor everyday interaction refinements based on early use.</li>
         </ul>
       </div>
 
@@ -600,16 +609,17 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
           <span class="tag tag--purple">Exploring</span>
         </div>
         <ul class="bullet-list">
-          <li><strong>Optional cross-platform cloud sync:</strong> being evaluated based on user demand while keeping offline-first use the default.</li>
-          <li><strong>Home Screen widget:</strong> see your Low Stock count at a glance.</li>
+          <li><strong>On-device box-label OCR + local barcode memory:</strong> scan boxed spool labels to pre-fill details 100% offline with zero database to maintain.</li>
           <li><strong>QR spool labels:</strong> printable and scannable labels to jump straight to any spool on your shelf.</li>
+          <li><strong>Home Screen widget:</strong> see your Low Stock count at a glance.</li>
+          <li><strong>Optional cross-platform cloud sync:</strong> being evaluated based on user demand while keeping offline-first use the default.</li>
         </ul>
       </div>
     </div>
   </section>
 
   <section class="foot">
-    SpoolTrack - Filament Tracker &middot; 100% offline 3D printing filament inventory &middot; <a href="https://ignint.github.io/spooltrack-privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+    SpoolTrack - Filament Tracker &middot; 100% offline 3D printing filament inventory &middot; Last updated January 1, 2027 &middot; <a href="https://ignint.github.io/spooltrack-privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
   </section>
 
 </main>
