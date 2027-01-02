@@ -31,27 +31,10 @@ p{margin:0;color:var(--muted)}
 .pill-card span{font-size:13.5px;color:var(--muted)}
 a.inline{color:var(--text);text-decoration:underline dotted rgba(238,242,247,.5);text-underline-offset:4px}
 footer{padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-html{scrollbar-gutter:stable}
-.site-nav{position:sticky;top:0;z-index:10;background:rgba(11,14,20,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(238,242,247,.10);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:20px}
-.site-nav-inner{max-width:680px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
-.nav-brand{color:#eef2f7;font-size:14.5px;font-weight:600;text-decoration:none;letter-spacing:-.01em}
-.nav-links{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px}
-.nav-links a{color:rgba(238,242,247,.66);text-decoration:none;font-weight:500}
-.nav-links a:hover,.nav-links a.active{color:#eef2f7}
 </style>
 </head>
 <body>
-  <nav class="site-nav" aria-label="Primary">
-  <div class="site-nav-inner">
-    <a class="nav-brand" href="https://ignint.net/">Ignint Industries</a>
-    <div class="nav-links">
-      <a href="https://ignint.net/" class="active">Home</a>
-      <a href="https://ignint.net/spooltrack/">SpoolTrack</a>
-      <a href="https://ignint.net/spooltrack/privacy//">Privacy</a>
-      <a href="mailto:tyler@ignint.net">Support</a>
-    </div>
-  </div>
-</nav>
+<script src="/nav.js"></script>
 <main>
   <header>
     <div class="eyebrow-row">
@@ -80,7 +63,7 @@ html{scrollbar-gutter:stable}
       <p>Track how much filament remains on every spool in your workshop, log print usage in seconds with quick-subtract and Undo, flag abrasive CF/GF spools with hardened nozzle reminders, and filter by material or low stock &mdash; completely offline with unlimited spools.</p>
       <div class="links">
         <a class="btn btn--primary" href="https://ignint.net/spooltrack/">Public Roadmap</a>
-        <a class="btn" href="https://ignint.net/spooltrack/privacy//" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a class="btn" href="https://ignint.net/spooltrack/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
         <a class="btn" href="mailto:tyler@ignint.net">Support</a>
       </div>
     </div>
