@@ -24,6 +24,8 @@ p{margin:0;color:var(--muted)}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 16px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;background:var(--dim);color:var(--text);border:1px solid var(--line)}
 .btn--primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn--play{background:var(--teal);border-color:var(--teal);color:#0b0e14;font-weight:600;transition:background .15s ease,border-color .15s ease}
+.btn--play:hover{background:#5eead4;border-color:#5eead4}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 @media(max-width:520px){.grid{grid-template-columns:1fr}}
 .pill-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
@@ -65,7 +67,7 @@ footer{padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:
       <div class="links">
         <a class="btn btn--primary" href="https://ignint.net/spooltrack/">Public Roadmap</a>
         <a class="btn" href="https://ignint.net/spooltrack/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
-        <a class="btn" href="mailto:tyler@ignint.net">Support</a> <a class="btn" href="https://play.google.com/store/apps/details?id=com.ignint.spooltrack" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+        <a class="btn" href="mailto:tyler@ignint.net">Support</a> <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.ignint.spooltrack" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
       </div>
     </div>
   </section>
