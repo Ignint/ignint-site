@@ -6,7 +6,7 @@
     '.nav-brand{color:#eef2f7;font-size:14.5px;font-weight:600;text-decoration:none;letter-spacing:-.01em}',
     '.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-size:13.5px}',
     '.nav-links a{color:rgba(238,242,247,.66);text-decoration:none;font-weight:500}',
-    '.nav-links a:hover,.nav-links a.active{color:#eef2f7}'
+    '.nav-links a:hover,.nav-links a.active{color:#eef2f7}',
     '.nav-logo{height:24px;width:auto;display:block}',
   ].join('');
 
