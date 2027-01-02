@@ -7,6 +7,7 @@
     '.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-size:13.5px}',
     '.nav-links a{color:rgba(238,242,247,.66);text-decoration:none;font-weight:500}',
     '.nav-links a:hover,.nav-links a.active{color:#eef2f7}'
+    '.nav-logo{height:24px;width:auto;display:block}',
   ].join('');
 
   var style = document.createElement('style');
@@ -35,7 +36,11 @@
   var brand = document.createElement('a');
   brand.className = 'nav-brand';
   brand.href = 'https://ignint.net/';
-  brand.textContent = 'Ignint Industries';
+  var logo = document.createElement('img');
+  logo.src = '/logo.svg';
+  logo.alt = 'Ignint Industries';
+  logo.className = 'nav-logo';
+  brand.appendChild(logo);
 
   var row = document.createElement('div');
   row.className = 'nav-links';
